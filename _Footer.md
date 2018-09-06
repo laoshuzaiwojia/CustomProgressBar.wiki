@@ -1,1 +1,0 @@
-![演示](https://raw.githubusercontent.com/laoshuzaiwojia/CustomProgressBar/master/img/1536234112490.gif)
